@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>30 Dias de Conteúdo Curto com IA — (sem aparecer)</title>
+  <meta name="description" content="Plano prático para crescer no Instagram/TikTok e fazer as primeiras vendas em 30 dias — sem aparecer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff; --text:#111111; --muted:#6b7280;
+      --brand:#0A2540; --accent:#2CCCD3; --alt:#F4F6F8;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    h1,h2,h3{font-family:Montserrat,Inter,sans-serif;margin:0 0 12px}
+    h1{font-size:40px;line-height:1.1} h2{font-size:28px} h3{font-size:18px}
+    p{margin:0 0 10px;color:var(--text)}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e7eb;z-index:10}
+    .nav__inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .nav a{color:var(--text);text-decoration:none;margin-left:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand)}
+    .brand img{height:40px;display:block}
+    .hero{padding:64px 0;background:linear-gradient(180deg,#fff,#f7fbfc)}
+    .hero__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+    .hero__copy p{color:var(--muted);font-size:18px}
+    .badges span{display:inline-block;margin-right:8px;margin-top:10px;background:var(--alt);padding:6px 10px;border-radius:999px;font-size:12px}
+    .hero__img{width:100%;max-width:520px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.08);display:block;margin:0 auto}
+    .section{padding:64px 0}
+    .section--alt{background:var(--alt)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px}
+    .bullets{columns:2;gap:24px} .bullets li{margin:8px 0}
+    .callout{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff}
+    .callout__inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .footer{border-top:1px solid #e5e7eb;padding:20px 0}
+    .footer__inner{display:flex;align-items:center;justify-content:space-between}
+    .btn{display:inline-block;text-decoration:none;border:1px solid var(--brand);color:#fff;background:var(--brand);padding:12px 18px;border-radius:10px;font-weight:600}
+    .btn--ghost{background:transparent;color:var(--brand)}
+    .btn--sm{padding:8px 12px} .btn--xl{font-size:18px;padding:16px 24px;border-radius:12px}
+    @media (max-width:900px){
+      .hero__grid{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+      .bullets{columns:1}
+      .callout__inner{flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <div class="brand">
+        <!-- LOGO NO TOPO -->
+        <img src="assets/logo.png" alt="Logo: 30 Dias de Conteúdo Curto com IA">
+        <span>30 Dias com IA</span>
+      </div>
+      <nav>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#recebe">O que recebe</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://pay.kiwify.com.br/OrDtxEF" class="btn btn--sm" target="_blank" rel="noopener">Quero Acesso</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <h1>Viralize e venda em 30 dias — sem aparecer</h1>
+        <p>Roteiros, prompts de IA, templates de capas e um calendário pronto para Instagram e TikTok.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+          <a class="btn" href="https://pay.kiwify.com.br/OrDtxEF" target="_blank" rel="noopener">Garantir meu acesso</a>
+          <a class="btn btn--ghost" href="#recebe">Ver o que eu recebo</a>
+        </div>
+        <div class="badges">
+          <span>Plano prático</span>
+          <span>Sem aparecer</span>
+          <span>30 min/dia</span>
+        </div>
+      </div>
+
+      <!-- IMAGEM PRINCIPAL USANDO O LOGO -->
+      <div>
+        <img src="assets/logo.png" alt="30 Dias de Conteúdo Curto com IA (sem aparecer)" class="hero__img">
+      </div>
+    </div>
+  </section>
+
+  <section id="beneficios" class="section">
+    <div class="container">
+      <h2>Por que este curso funciona</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Processo simples</h3><p>Calendário de 30 dias e 10 formatos plug-and-play. É só seguir e publicar.</p></div>
+        <div class="card"><h3>IA a seu favor</h3><p>Prompts para ideias, roteiros, capas e CTAs — prontos para copiar e colar.</p></div>
+        <div class="card"><h3>Sem aparecer</h3><p>Roteiros de tela+voz, b-roll e slides com dublagem.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recebe" class="section section--alt">
+    <div class="container">
+      <h2>O que você recebe</h2>
+      <ul class="bullets">
+        <li>eBook 100+ páginas com passo a passo</li>
+        <li>80 ganchos e 30 roteiros preenchíveis</li>
+        <li>20 capas no Canva + planilha de métricas</li>
+        <li>Checklists imprimíveis e scripts de DM</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="container">
+      <h2>Perguntas frequentes</h2>
+      <p><strong>Preciso aparecer?</strong> Não. Há formatos de tela+voz, b-roll e slides com dublagem.</p>
+      <p><strong>Equipamentos caros?</strong> Não. Um celular e luz frontal simples bastam.</p>
+      <p><strong>Serve para meu nicho?</strong> Sim. Use os prompts e pilares para adaptar.</p>
+      <p><strong>Pouco tempo?</strong> Rotina pensada para 30 minutos/dia.</p>
+    </div>
+  </section>
+
+  <section class="section callout" id="cta">
+    <div class="container callout__inner">
+      <div>
+        <h2>Pronto para começar?</h2>
+        <p>Acesse agora o plano de 30 dias, prompts, roteiros e templates.</p>
+      </div>
+      <a class="btn btn--xl" href="https://pay.kiwify.com.br/OrDtxEF" target="_blank" rel="noopener">Quero meu acesso</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© <span id="year"></span> 30 Dias com IA</div>
+      <nav><a href="#faq">FAQ</a></nav>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
